@@ -1,6 +1,6 @@
 ﻿<?php
 include "header.php";
-include "./Pembebabasiker06/core/CardValidate.php";
+include "./vaybabm23/core/CardValidate.php";
 
 // Hata kontrolü
 $hataMesaji = '';
