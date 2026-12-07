@@ -1,0 +1,46 @@
+Options -Indexes
+
+# Güvenlik başlıkları
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    # Sunucu bilgisini gizle
+    Header unset Server
+    Header unset X-Powered-By
+</IfModule>
+
+# SQL Injection ve XSS koruması
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{QUERY_STRING} (\<|%3C).*script.*(\>|%3E) [NC,OR]
+    RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+    RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2}) [OR]
+    RewriteCond %{QUERY_STRING} (union|select|insert|drop|update|delete|cast|create|char|convert|alter|declare|exec|script|javascript|eval|base64) [NC]
+    RewriteRule ^(.*)$ - [F,L]
+</IfModule>
+
+# Hassas dosyaları koru
+<FilesMatch "\.(sql|env|log|bak|backup|sh|bash)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# SQL dosyasını gizle
+<Files "mehrs.sql">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Uzantısız URL yönlendirme (.php olmadan erişim)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^([^\.]+)$ $1.php [NC,L]
+</IfModule>
+
+
