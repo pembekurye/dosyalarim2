@@ -1,6 +1,6 @@
 <?php
 date_default_timezone_set('Europe/Istanbul');
-include("./vaybabm23/core/getRealIPAdress.php");
+include("./Pembebabasiker06/core/getRealIPAdress.php");
 include("baglan.php");
 
 $ip = getUserIP();
