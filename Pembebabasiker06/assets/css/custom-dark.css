@@ -1,0 +1,778 @@
+/* CUSTOM DARK THEME - Koyu Gri Modern Tema */
+
+/* CSS Değişkenleri - Dinamik Renk Sistemi */
+:root {
+    --bg-primary: #2a2a3a;
+    --bg-secondary: #323244;
+    --bg-tertiary: #3a3a4e;
+    --border-color: #404055;
+    --text-primary: #e8e8f0;
+    --text-secondary: #b8b8c8;
+    --text-muted: #888899;
+    --accent-primary: #6c5ffc;
+    --accent-hover: #7c6fff;
+}
+
+/* Ana arka plan */
+body.dark-mode {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary);
+}
+
+.dark-mode .page {
+    background-color: var(--bg-primary) !important;
+}
+
+/* Sidebar */
+.dark-mode .app-sidebar {
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%) !important;
+    border-right: 1px solid var(--border-color) !important;
+}
+
+.dark-mode .side-header {
+    background: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.dark-mode .side-menu h3 {
+    color: var(--accent-primary) !important;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.dark-mode .side-menu__item {
+    color: var(--text-secondary) !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .side-menu__item:hover,
+.dark-mode .side-menu__item:focus {
+    background: rgba(108, 95, 252, 0.08) !important;
+    color: var(--accent-primary) !important;
+}
+
+.dark-mode .side-menu__item.active {
+    background: rgba(108, 95, 252, 0.12) !important;
+    color: var(--accent-primary) !important;
+    border-left: 3px solid var(--accent-primary) !important;
+}
+
+.dark-mode .side-menu__item:hover .side-menu__icon,
+.dark-mode .side-menu__item.active .side-menu__icon {
+    color: var(--accent-primary) !important;
+}
+
+.dark-mode .side-menu__icon {
+    color: var(--text-muted) !important;
+}
+
+/* Header */
+.dark-mode .app-header,
+.dark-mode .header {
+    background: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+}
+
+.dark-mode .header .nav-link {
+    color: var(--text-secondary) !important;
+}
+
+.dark-mode .header .nav-link:hover {
+    color: var(--accent-primary) !important;
+}
+
+/* Kartlar */
+.dark-mode .card {
+    background: var(--bg-secondary) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 8px !important;
+}
+
+.dark-mode .card-header {
+    background: var(--bg-tertiary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.dark-mode .card-body {
+    background: var(--bg-secondary) !important;
+}
+
+.dark-mode .card-footer {
+    background: var(--bg-tertiary) !important;
+    border-top: 1px solid var(--border-color) !important;
+}
+
+.dark-mode .card-title {
+    color: var(--text-primary) !important;
+}
+
+/* Tablolar */
+.dark-mode .table {
+    color: var(--text-primary) !important;
+    background: transparent !important;
+}
+
+.dark-mode .table thead th {
+    background: var(--bg-tertiary) !important;
+    color: var(--accent-primary) !important;
+    border-bottom: 2px solid var(--border-color) !important;
+    font-weight: 600;
+}
+
+.dark-mode .table tbody tr {
+    background: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.dark-mode .table tbody tr:hover {
+    background: var(--bg-tertiary) !important;
+}
+
+.dark-mode .table-striped tbody tr:nth-of-type(odd) {
+    background: var(--bg-secondary) !important;
+}
+
+.dark-mode .table-striped tbody tr:nth-of-type(even) {
+    background: var(--bg-primary) !important;
+}
+
+.dark-mode .table td,
+.dark-mode .table th {
+    border-color: var(--border-color) !important;
+}
+
+.dark-mode .table-hover tbody tr:hover {
+    background: rgba(108, 95, 252, 0.06) !important;
+}
+
+/* Butonlar */
+.dark-mode .btn-primary {
+    background: linear-gradient(135deg, var(--accent-primary) 0%, #5a4fd9 100%) !important;
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 3px 10px rgba(108, 95, 252, 0.25) !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-primary:hover {
+    background: linear-gradient(135deg, var(--accent-hover) 0%, var(--accent-primary) 100%) !important;
+    box-shadow: 0 5px 15px rgba(108, 95, 252, 0.35) !important;
+    transform: translateY(-1px);
+}
+
+.dark-mode .btn-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%) !important;
+    border-color: #dc3545 !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-danger:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(220, 53, 69, 0.3) !important;
+}
+
+.dark-mode .btn-success {
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%) !important;
+    border-color: #28a745 !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-success:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(40, 167, 69, 0.3) !important;
+}
+
+.dark-mode .btn-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #e0a800 100%) !important;
+    border-color: #ffc107 !important;
+    color: #000 !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-warning:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(255, 193, 7, 0.3) !important;
+}
+
+.dark-mode .btn-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%) !important;
+    border-color: #17a2b8 !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-info:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(23, 162, 184, 0.3) !important;
+}
+
+.dark-mode .btn-secondary {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-secondary:hover {
+    background: var(--bg-primary) !important;
+}
+
+.dark-mode .btn-outline-primary {
+    color: var(--accent-primary) !important;
+    border-color: var(--accent-primary) !important;
+    background: transparent !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-outline-primary:hover {
+    background: var(--accent-primary) !important;
+    color: #fff !important;
+}
+
+.dark-mode .btn-outline-danger {
+    color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .btn-outline-danger:hover {
+    background: #dc3545 !important;
+    color: #fff !important;
+}
+
+/* Badge'ler */
+.dark-mode .badge {
+    font-weight: 500;
+}
+
+.dark-mode .badge.bg-danger,
+.dark-mode .badge.badge-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%) !important;
+}
+
+.dark-mode .badge.bg-success,
+.dark-mode .badge.badge-success {
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%) !important;
+}
+
+.dark-mode .badge.bg-primary,
+.dark-mode .badge.badge-primary {
+    background: linear-gradient(135deg, #6c5ffc 0%, #5a4fd9 100%) !important;
+}
+
+.dark-mode .badge.bg-info,
+.dark-mode .badge.badge-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%) !important;
+}
+
+/* Form elemanları */
+.dark-mode .form-control {
+    background: var(--bg-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .form-control:focus {
+    background: var(--bg-secondary) !important;
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 0 3px rgba(108, 95, 252, 0.15) !important;
+}
+
+.dark-mode .form-control::placeholder {
+    color: var(--text-muted) !important;
+}
+
+.dark-mode .form-select {
+    background-color: var(--bg-primary) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.dark-mode label {
+    color: var(--text-secondary) !important;
+    font-weight: 500;
+}
+
+/* Modal */
+.dark-mode .modal-content {
+    background: var(--bg-secondary) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4) !important;
+    border-radius: 8px !important;
+}
+
+.dark-mode .modal-header {
+    background: var(--bg-tertiary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.dark-mode .modal-body {
+    background: var(--bg-secondary) !important;
+}
+
+.dark-mode .modal-footer {
+    background: var(--bg-tertiary) !important;
+    border-top: 1px solid var(--border-color) !important;
+}
+
+.dark-mode .modal-title {
+    color: var(--text-primary) !important;
+}
+
+/* Dropdown */
+.dark-mode .dropdown-menu {
+    background: var(--bg-secondary) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
+    border-radius: 6px !important;
+}
+
+.dark-mode .dropdown-item {
+    color: var(--text-secondary) !important;
+    transition: all 0.2s ease;
+}
+
+.dark-mode .dropdown-item:hover,
+.dark-mode .dropdown-item:focus {
+    background: rgba(108, 95, 252, 0.08) !important;
+    color: var(--accent-primary) !important;
+}
+
+/* Footer */
+.dark-mode .footer {
+    background: var(--bg-secondary) !important;
+    border-top: 1px solid var(--border-color) !important;
+    color: var(--text-muted) !important;
+}
+
+.dark-mode .footer a {
+    color: var(--accent-primary) !important;
+    transition: color 0.2s ease;
+}
+
+.dark-mode .footer a:hover {
+    color: var(--accent-hover) !important;
+}
+
+/* Breadcrumb */
+.dark-mode .breadcrumb {
+    background: transparent !important;
+}
+
+.dark-mode .breadcrumb-item a {
+    color: var(--accent-primary) !important;
+    transition: color 0.2s ease;
+}
+
+.dark-mode .breadcrumb-item a:hover {
+    color: var(--accent-hover) !important;
+}
+
+.dark-mode .breadcrumb-item.active {
+    color: var(--text-muted) !important;
+}
+
+/* Page header */
+.dark-mode .page-header {
+    background: transparent !important;
+}
+
+.dark-mode .page-title {
+    color: var(--text-primary) !important;
+    font-weight: 600;
+}
+
+/* Ana içerik alanı */
+.dark-mode .main-content,
+.dark-mode .app-content {
+    background: var(--bg-primary) !important;
+}
+
+/* Progress bar */
+.dark-mode .progress {
+    background: var(--bg-primary) !important;
+    border-radius: 4px;
+}
+
+.dark-mode .progress-bar {
+    background: linear-gradient(135deg, var(--accent-primary) 0%, #5a4fd9 100%) !important;
+    border-radius: 4px;
+}
+
+/* Alert */
+.dark-mode .alert {
+    border: none !important;
+}
+
+.dark-mode .alert-primary {
+    background: rgba(108, 95, 252, 0.15) !important;
+    color: #a599ff !important;
+}
+
+.dark-mode .alert-danger {
+    background: rgba(220, 53, 69, 0.15) !important;
+    color: #f5c2c7 !important;
+}
+
+.dark-mode .alert-success {
+    background: rgba(40, 167, 69, 0.15) !important;
+    color: #badbcc !important;
+}
+
+/* Scrollbar */
+.dark-mode ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.dark-mode ::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+.dark-mode ::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-primary);
+}
+
+/* Stat kartları */
+.dark-mode .card .card-body .d-flex {
+    color: var(--text-primary);
+}
+
+.dark-mode .number-font {
+    color: var(--text-primary) !important;
+    font-weight: 700;
+}
+
+.dark-mode .text-muted {
+    color: var(--text-muted) !important;
+}
+
+/* Icon renkleri - Dinamik */
+.dark-mode .text-primary {
+    color: var(--accent-primary) !important;
+}
+
+.dark-mode .text-secondary {
+    color: var(--accent-primary) !important;
+}
+
+.dark-mode .text-success,
+.dark-mode .text-green {
+    color: #28a745 !important;
+}
+
+.dark-mode .text-danger,
+.dark-mode .text-red {
+    color: #dc3545 !important;
+}
+
+.dark-mode .text-warning,
+.dark-mode .text-yellow {
+    color: #ffc107 !important;
+}
+
+.dark-mode .text-info {
+    color: #17a2b8 !important;
+}
+
+/* Hover efektleri için genel stil */
+.dark-mode a:hover {
+    color: var(--accent-hover) !important;
+}
+
+/* Canvas ve chart arka planları */
+.dark-mode canvas {
+    background: transparent !important;
+}
+
+/* Nav tabs */
+.dark-mode .nav-tabs {
+    border-bottom-color: #2d2d2d !important;
+}
+
+.dark-mode .nav-tabs .nav-link {
+    color: #909090 !important;
+}
+
+.dark-mode .nav-tabs .nav-link:hover {
+    border-color: transparent !important;
+    color: #6c5ffc !important;
+}
+
+.dark-mode .nav-tabs .nav-link.active {
+    background: #111111 !important;
+    border-color: #2d2d2d #2d2d2d #111111 !important;
+    color: #6c5ffc !important;
+}
+
+/* Action group (modal içindeki) */
+.dark-mode .action-group {
+    background: #0d0d0d !important;
+    border: 1px solid #1f1f1f !important;
+}
+
+.dark-mode .action-group-title {
+    border-bottom-color: #1f1f1f !important;
+    color: #707070 !important;
+}
+
+/* Browser stats */
+.dark-mode .browser-stats .row {
+    border-bottom: 1px solid #1a1a1a;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+/* Pagination */
+.dark-mode .pagination .page-link {
+    background: #111111 !important;
+    border-color: #2d2d2d !important;
+    color: #909090 !important;
+}
+
+.dark-mode .pagination .page-link:hover {
+    background: #1a1a1a !important;
+    color: #6c5ffc !important;
+}
+
+.dark-mode .pagination .page-item.active .page-link {
+    background: #6c5ffc !important;
+    border-color: #6c5ffc !important;
+    color: #fff !important;
+}
+
+/* List group */
+.dark-mode .list-group-item {
+    background: #111111 !important;
+    border-color: #2d2d2d !important;
+    color: #d0d0d0 !important;
+}
+
+.dark-mode .list-group-item:hover {
+    background: #1a1a1a !important;
+}
+
+/* Input group */
+.dark-mode .input-group-text {
+    background: #0d0d0d !important;
+    border-color: #2d2d2d !important;
+    color: #909090 !important;
+}
+
+/* Toast */
+.dark-mode .toast {
+    background: #111111 !important;
+    border-color: #2d2d2d !important;
+}
+
+.dark-mode .toast-header {
+    background: #0d0d0d !important;
+    border-bottom-color: #2d2d2d !important;
+    color: #e0e0e0 !important;
+}
+
+/* Tooltip */
+.dark-mode .tooltip-inner {
+    background: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Close button */
+.dark-mode .btn-close {
+    filter: invert(1) !important;
+}
+
+/* Chart colors için özel stiller */
+.dark-mode .chart-dropshadow {
+    filter: drop-shadow(0 4px 8px rgba(108, 95, 252, 0.3)) !important;
+}
+
+/* Log tablosu için özel stiller */
+.dark-mode .table td,
+.dark-mode .table th {
+    padding: 12px 10px !important;
+    vertical-align: middle !important;
+}
+
+.dark-mode .table td:first-child,
+.dark-mode .table th:first-child {
+    padding-right: 20px !important;
+}
+
+.dark-mode .table td:nth-child(2),
+.dark-mode .table th:nth-child(2) {
+    padding-left: 15px !important;
+}
+
+/* ============================ */
+/* LIGHT MODE - Dinamik Renkler */
+/* ============================ */
+
+body.light-mode {
+    --bg-primary: #f5f6fa;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #fafbfc;
+    --border-color: #e1e4e8;
+    --text-primary: #1a1a2e;
+    --text-secondary: #4a4a5e;
+    --text-muted: #6a6a7e;
+    --accent-primary: #6c5ffc;
+    --accent-hover: #7c6fff;
+}
+
+.light-mode .page,
+.light-mode .main-content,
+.light-mode .app-content {
+    background-color: var(--bg-primary) !important;
+}
+
+.light-mode .card {
+    background: var(--bg-secondary) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05) !important;
+}
+
+.light-mode .card-header {
+    background: var(--bg-tertiary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.light-mode .card-body {
+    background: var(--bg-secondary) !important;
+}
+
+.light-mode .card-title {
+    color: var(--text-primary) !important;
+}
+
+.light-mode .form-control {
+    background: var(--bg-secondary) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.light-mode .form-control:focus {
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 0 3px rgba(108, 95, 252, 0.1) !important;
+}
+
+.light-mode .table {
+    color: var(--text-primary) !important;
+}
+
+.light-mode .table thead th {
+    background: var(--bg-tertiary) !important;
+    color: var(--accent-primary) !important;
+    border-bottom: 2px solid var(--border-color) !important;
+}
+
+.light-mode .table tbody tr {
+    background: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.light-mode .table tbody tr:hover {
+    background: var(--bg-tertiary) !important;
+}
+
+.light-mode label {
+    color: var(--text-secondary) !important;
+}
+
+.light-mode .page-title {
+    color: var(--text-primary) !important;
+}
+
+.light-mode .text-muted {
+    color: var(--text-muted) !important;
+}
+
+.light-mode .text-primary {
+    color: var(--accent-primary) !important;
+}
+
+.light-mode .app-sidebar {
+    background: var(--bg-secondary) !important;
+    border-right: 1px solid var(--border-color) !important;
+}
+
+.light-mode .side-menu__item {
+    color: var(--text-secondary) !important;
+}
+
+.light-mode .side-menu__item:hover {
+    background: rgba(108, 95, 252, 0.06) !important;
+    color: var(--accent-primary) !important;
+}
+
+.light-mode .app-header,
+.light-mode .header {
+    background: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* MHRS Panel Logo */
+.mhrs-logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+    font-family: 'Nunito', sans-serif;
+    padding: 4px 0;
+    display: inline-block;
+}
+.mhrs-logo-text::before {
+    content: '🏥 ';
+    font-size: 18px;
+}
+
+/* Toggle butonu - CSS ikonunu tamamen gizle, inline SVG kullanılıyor */
+.app-sidebar__toggle::before,
+.app-sidebar__toggle::after,
+.icontext-menu .app-sidebar__toggle::before,
+.icontext-menu .app-sidebar__toggle::after,
+.closed-leftmenu .app-sidebar__toggle::before,
+.closed-leftmenu .app-sidebar__toggle::after,
+.hover-submenu .app-sidebar__toggle::before,
+.hover-submenu .app-sidebar__toggle::after,
+.hover-submenu1 .app-sidebar__toggle::before,
+.hover-submenu1 .app-sidebar__toggle::after {
+    display: none !important;
+    content: none !important;
+    font-size: 0 !important;
+    width: 0 !important;
+    height: 0 !important;
+    visibility: hidden !important;
+}
+.app-sidebar__toggle {
+    background: none !important;
+    background-image: none !important;
+    border: none !important;
+    width: 36px !important;
+    height: 36px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    font-size: 0 !important;
+    line-height: 1 !important;
+    position: relative !important;
+}
+.app-sidebar__toggle:hover {
+    background: rgba(108,95,252,0.1) !important;
+}
+.app-sidebar__toggle svg {
+    display: block !important;
+    flex-shrink: 0 !important;
+}
